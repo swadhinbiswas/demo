@@ -116,6 +116,19 @@ nav {
     border-radius: 2px;
 }
 
+/* Hamburger animation */
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -6px);
+}
+
 /* Main content */
 .container {
     max-width: 1200px;
@@ -543,6 +556,8 @@ footer {
         transition: 0.3s;
         box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
         padding: 2rem 0;
+        max-height: calc(100vh - 70px);
+        overflow-y: auto;
     }
     
     .nav-menu.active {
@@ -592,5 +607,29 @@ footer {
     
     .footer-bottom {
         text-align: center;
+    }
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+    header {
+        padding: 1rem 0.5rem;
+    }
+    
+    header h1 {
+        font-size: 1.7rem;
+    }
+    
+    .container {
+        padding: 0 0.5rem;
+    }
+    
+    section {
+        padding: 1.5rem;
+    }
+    
+    .nav-menu {
+        top: 60px;
+        max-height: calc(100vh - 60px);
     }
 }
