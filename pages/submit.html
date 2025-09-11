@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Submit your paper to Global Open Research - A student-friendly, open-access research journal with transparent fees.">
+    <meta name="keywords" content="submit paper, open research, student journal, transparent publishing">
+    <meta name="author" content="Global Open Research">
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link rel="stylesheet" href="../style.css">
+    <title>Submit Paper - Global Open Research</title>
+</head>
+<body>
+    <header>
+        <h1>📝 Submit Your Paper</h1>
+        <p>Share your research with the global academic community through our transparent, low-cost publishing platform.</p>
+    </header>
+    
+    <nav>
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">GOR</a>
+            <ul class="nav-menu">
+                <li><a href="../index.html#different">Different</a></li>
+                <li><a href="../index.html#fees">Fees</a></li>
+                <li><a href="../index.html#rules">Rules</a></li>
+                <li><a href="../index.html#process">Process</a></li>
+                <li><a href="../index.html#support">Support</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <section class="submit-form">
+            <h2>Paper Submission Form</h2>
+            <p>Please fill out the following form to submit your research paper to Global Open Research.</p>
+            
+            <form id="paper-submission-form">
+                <div class="form-group">
+                    <label for="title">Paper Title *</label>
+                    <input type="text" id="title" name="title" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="abstract">Abstract *</label>
+                    <textarea id="abstract" name="abstract" rows="5" required></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="authors">Author(s) *</label>
+                    <input type="text" id="authors" name="authors" placeholder="Enter author names separated by commas" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Contact Email *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="institution">Institution *</label>
+                    <input type="text" id="institution" name="institution" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="keywords">Keywords *</label>
+                    <input type="text" id="keywords" name="keywords" placeholder="Enter keywords separated by commas" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="file">Upload Paper (PDF) *</label>
+                    <input type="file" id="file" name="file" accept=".pdf" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="fee-payment">Fee Payment Method</label>
+                    <select id="fee-payment" name="fee-payment">
+                        <option value="credit-card">Credit Card</option>
+                        <option value="paypal">PayPal</option>
+                        <option value="crypto">Cryptocurrency</option>
+                        <option value="opencollective">Open Collective</option>
+                    </select>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="ai-declaration" name="ai-declaration" required>
+                    <label for="ai-declaration">I declare that this paper contains no AI-generated content *</label>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="plagiarism-declaration" name="plagiarism-declaration" required>
+                    <label for="plagiarism-declaration">I declare that this paper is original and contains no plagiarized content *</label>
+                </div>
+                
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="cc-license" name="cc-license" required>
+                    <label for="cc-license">I agree to publish this paper under the Creative Commons (CC-BY) license *</label>
+                </div>
+                
+                <div class="form-group">
+                    <button type="submit">Submit Paper ($3 Fee)</button>
+                </div>
+            </form>
+        </section>
+        
+        <section class="submission-guidelines">
+            <h2>Submission Guidelines</h2>
+            <ul>
+                <li>Papers must be in PDF format and no larger than 10MB</li>
+                <li>All submissions are subject to our AI content detection process</li>
+                <li>Papers will be reviewed by our anonymous community editorial board</li>
+                <li>Review process typically takes 2-3 weeks</li>
+                <li>Accepted papers will be assigned a DOI and published online</li>
+                <li>Publication fee is $3, payable after acceptance</li>
+            </ul>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 Global Open Research. All rights reserved.</p>
+        <p>Contact us at: <a href="mailto:globalopenresearch@gmail.com">globalopenresearch@gmail.com</a> or <a href="mailto:mail@globalopenresearch.org">mail@globalopenresearch.org</a></p>
+    </footer>
+    
+    <script src="../script.js"></script>
+    <script>
+        // Form submission handling
+        document.getElementById('paper-submission-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your submission! Please note that this is a demo form. In a real implementation, this would connect to a server to process your submission.');
+        });
+    </script>
+</body>
+</html>
